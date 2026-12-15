@@ -7,7 +7,7 @@
  * Hand-written notes and major/minor overrides live in js/update-notes.js and are never overwritten.
  */
 window.SN_UPDATES = {
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "items": [
     {
       "platform": "tiktok",
